@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+beautifulsoup4
+requests
+scikit-learn
+nltk
+spacy
+aiofiles
+lxml
+fake-useragent
+# FIX 17 — sentence-transformers was missing from requirements.txt.
+# The package was used in analyzer.py but never listed here, so a fresh
+# `pip install -r requirements.txt` produced a broken backend that crashed
+# on startup with ImportError, which in turn made ALL endpoints return 500
+# (including scrape-job and parse-job-text which don't even use the model).
+sentence-transformers
+numpy
